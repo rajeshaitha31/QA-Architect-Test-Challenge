@@ -1,0 +1,7 @@
+pages\ProductsPage.class
+utils\APIUtils.class
+pages\LoginPage.class
+pages\CartPage.class
+pages\CheckoutPage.class
+utils\PriceCalculator.class
+core\DriverFactory.class
