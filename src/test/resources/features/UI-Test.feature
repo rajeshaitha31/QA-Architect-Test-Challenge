@@ -1,5 +1,4 @@
 Feature: Checkout
-Scenario: Verify tax
  Scenario: Check item total cost and tax
   Given I am on the home page
   And I login in with the following details

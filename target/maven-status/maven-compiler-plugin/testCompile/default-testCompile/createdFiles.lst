@@ -1,3 +1,7 @@
+base\BaseTest.class
 stepdefinitions\api\ApiSteps.class
 runners\TestRunner.class
+stepdefinitions\api\UserSteps.class
+utils\ConfigReader.class
 stepdefinitions\ui\CheckoutSteps.class
+context\TestContext.class
